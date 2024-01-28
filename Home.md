@@ -7,3 +7,18 @@ https://en.wikipedia.org/wiki/Japanese_input_method
 
 
 https://en.wikipedia.org/wiki/Korean_language_and_computers
+
+
+assembler characters
+
+ASCII-код в цифрах
+
+[![image](https://github.com/barionleg/cellular-automata-post/assets/102619282/1bbfcad7-67e9-4d73-98fc-2ea06966f9df)
+](https://steemit.com/utopian-io/@brainalien/tutorial-basic-how-to-create-macros-character-in-assembly-language)
+
+ASCII-код в Binär
+
+[![image](https://github.com/barionleg/cellular-automata-post/assets/102619282/acc94235-cfbe-4f42-97cb-b318ef216bfd)
+](https://steemit.com/utopian-io/@brainalien/tutorial-basic-how-to-create-macros-character-in-assembly-language)
+
+
