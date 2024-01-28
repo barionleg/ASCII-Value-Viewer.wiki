@@ -22,3 +22,6 @@ ASCII-код в Binär
 ](https://steemit.com/utopian-io/@brainalien/tutorial-basic-how-to-create-macros-character-in-assembly-language)
 
 
+https://barionleg.github.io/ASCII-Value-Viewer/
+
+![image](https://github.com/barionleg/ASCII-Value-Viewer/assets/102619282/854d2db6-0cf8-44fc-a888-a5455a3f35a1)
