@@ -11,7 +11,7 @@ https://en.wikipedia.org/wiki/Korean_language_and_computers
 
 assembler characters
 
-ASCII-код в цифрах
+ASCII-код в цифрах 256
 
 [![image](https://github.com/barionleg/cellular-automata-post/assets/102619282/1bbfcad7-67e9-4d73-98fc-2ea06966f9df)
 ](https://steemit.com/utopian-io/@brainalien/tutorial-basic-how-to-create-macros-character-in-assembly-language)
