@@ -1,4 +1,4 @@
-Welcome to the units wiki!
+[Welcome to the units wiki!](https://github.com/barionleg/units/wiki)
 
 https://github.com/barionleg/units/wiki/_new
 
